@@ -1,0 +1,65 @@
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.form {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.input {
+    flex: 1;
+    padding: 0.5rem;
+    font-size: 1rem;
+}
+
+.button {
+    padding: 0.5rem 1rem;
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: #888;
+}
+
+.deleteButton {
+    margin-left: auto;
+    background: none;
+    border: none;
+    color: red;
+    cursor: pointer;
+}
+
+.editButton {
+    background: none;
+    border: none;
+    color: #0066cc;
+    cursor: pointer;
+}
+
+.saveButton {
+    background: none;
+    border: none;
+    color: green;
+    cursor: pointer;
+}
+
+.editInput {
+    flex: 1;
+    padding: 0.3rem;
+    font-size: 1rem;
+}
